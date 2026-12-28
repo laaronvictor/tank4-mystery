@@ -1,7 +1,7 @@
 # The Tank 4 Mystery
 A detective game about a sudden rise in mortalities in a salmon tank.
 
-![The game}(screenshot.png)
+![The game}(screenshot_ss.png)
 ## Business question
 What caused the spike, and what should the hatchery do?
 
