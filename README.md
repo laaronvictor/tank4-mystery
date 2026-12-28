@@ -1,7 +1,8 @@
 # The Tank 4 Mystery
 A detective game about a sudden rise in mortalities in a salmon tank.
 
-![The game](screenshot_ss.png)
+<img width="1133" height="584" alt="screenshot_ss" src="https://github.com/user-attachments/assets/ea55ce56-daa0-49cf-94ea-999fe26ffa1a" />
+
 ## Business question
 What caused the spike, and what should the hatchery do?
 
